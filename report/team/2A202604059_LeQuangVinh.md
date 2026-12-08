@@ -1,7 +1,7 @@
 # Báo cáo cá nhân Day 22 OMS
 
-* **Họ và tên:** [Điền họ tên của bạn, ví dụ: Lê Quang Vinh]
-* **MSSV:** [Điền MSSV của bạn]
+* **Họ và tên:** Lê Quang Vinh
+* **MSSV:** 2A202604059
 * **Vai trò trong nhóm:** Người 3 (Chỉnh sửa nhãn OMS dải ảnh `w11`–`w20` và đối chiếu thuộc tính `seat`)
 
 ## Phần việc phụ trách
