@@ -13,7 +13,7 @@
 |---:|---|---|---|
 | 1 | Nguyễn Xuân Lam | 2A202604051 | **Trưởng nhóm, gán nhãn và review.** Vẽ OMS `w01`–`w05` và pose `w01`, `w03`, `w04`, `w05`. Thu XML của người 1–3 trước và sau review, đối chiếu hai lượt gán trên ảnh gốc, tổng hợp bốn XML và kiểm hồ sơ nộp. |
 | 2 | Nguyễn Bình Anh | 2A202604063 | **Gán OMS và pose.** Vẽ OMS `w06`–`w10` và pose `w08`, `w09`, `w13`, `w20`. Kiểm chéo phần gán của người 1. |
-| 3 | Lê Công Vinh | 2A202604059 | **Sửa prelabel OMS.** Đối chiếu `work_noisy.xml` với ảnh gốc trên `w11`–`w20`, sửa nhãn và bổ sung box thiếu. Đối chiếu thuộc tính `seat` giữa box OMS và skeleton ở bản cuối. |
+| 3 | Lê Quang Vinh | 2A202604059 | **Sửa prelabel OMS.** Đối chiếu `work_noisy.xml` với ảnh gốc trên `w11`–`w20`, sửa nhãn và bổ sung box thiếu. Đối chiếu thuộc tính `seat` giữa box OMS và skeleton ở bản cuối. |
 | 4 | Nguyễn Tuấn Minh | 2A202603349 | **Gán độc lập và hỗ trợ QC.** Gán OMS từ ảnh trên `w08`, `w11`, `w13`, `w15`, `w17` và pose trên `w08`, `w13`, `w20` trong task riêng. Bàn giao bản export cho người 1 và cùng ghi bằng chứng vào phiếu QC và review log. |
 | 5 | | | |
 
