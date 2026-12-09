@@ -2,10 +2,10 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm
-- Level và ca
-- Mã gói đề
-- URL fork
+- Tên nhóm theo fork ABCXYZ
+- Level L2, ca chiều
+- Mã gói đề `class-b`
+- URL fork https://github.com/xuanlam13072004/K5-L2-DAY22-ABCXYZ-OMS
 
 ## Thành viên
 

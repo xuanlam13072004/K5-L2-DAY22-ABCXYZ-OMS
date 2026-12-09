@@ -14,7 +14,7 @@
 
 \- \*\*Task OMS (`exports/nguoi-2/\*/oms.xml`):\*\* Gán nhãn hộp bao (`person`, `child\_seat`, `item`) cùng các thuộc tính `seat`, `age`, `belt`, `can\_review` trên 5 ảnh `d22\_wb06.jpg` – `d22\_wb10.jpg`.
 
-\- \*\*Task Pose (`exports/nguoi-2/\*/pose.xml`):\*\* Gán khung xương 17 điểm khớp và gán thuộc tính `seat`, trạng thái `visible` / `occluded` / `outside` trên 4 ảnh `d22\_wb08.jpg`, `d22\_wb09.jpg`, `d22\_wb13.jpg`, `d22\_wb20.jpg` (để trống khung xương ở `d22\_wb09.jpg` do không có người).
+\- \*\*Task Pose (`exports/nguoi-2/\*/pose.xml`):\*\* Gán khung xương 17 điểm khớp và gán thuộc tính `seat`, trạng thái `visible` / `occluded` / `outside` trên 4 ảnh `d22\_wb08.jpg`, `d22\_wb09.jpg`, `d22\_wb13.jpg`, `d22\_wb20.jpg`. Bản XML của ảnh `d22\_wb09.jpg` có một skeleton ở ghế S5, khớp box OMS và ảnh gốc.
 
 
 
